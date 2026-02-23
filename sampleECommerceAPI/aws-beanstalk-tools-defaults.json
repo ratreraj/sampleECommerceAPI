@@ -1,0 +1,19 @@
+{
+  "region": "ap-south-1",
+  "configuration": "Debug",
+  "framework": "net9.0",
+  "self-contained": false,
+  "application": "sampleECommerceAPI",
+  "environment": "sampleECommerceAPI-dev",
+  "enable-xray": false,
+  "enhanced-health-type": "basic",
+  "additional-options": "\u0022aws:autoscaling:launchconfiguration,SecurityGroups\u0022=\u0022sg-00630cb4f1ef7b702\u0022;\u0022aws:ec2:vpc,Subnets\u0022=\u0022subnet-0d380e0325f047d0e\u0022",
+  "solution-stack": "64bit Amazon Linux 2 v2.12.4 running .NET Core",
+  "environment-type": "SingleInstance",
+  "cname": "sampleecommerceapi-dev",
+  "instance-type": "t3a.medium",
+  "key-pair": "api-key",
+  "instance-profile": "aws-elasticbeanstalk-ec2-role",
+  "service-role": "aws-elasticbeanstalk-service-role",
+  "proxy-server": "nginx"
+}
